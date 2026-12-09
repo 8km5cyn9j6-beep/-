@@ -1,0 +1,5 @@
+# Replace these examples with your own Chatlog chatroom IDs in a local file
+# named chatroom_ids.txt. Do not commit the real file.
+#
+# example_group_id_1@chatroom
+# example_group_id_2@chatroom

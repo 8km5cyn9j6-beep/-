@@ -1,0 +1,25 @@
+# Local configuration and runtime state
+mention_config.json
+mention_state.json
+wechat_sync_state.json
+
+# Local exports, logs and private chat data
+*.log
+@消息*.txt
+@消息*.md
+微信群@我汇总*
+wechat_sync_state*.json
+
+# Local/private packaging and working directories
+wechat_mentions_for_workbuddy_package.zip
+wechat_mentions_for_workbuddy_package/
+.workbuddy/
+__pycache__/
+*.py[cod]
+chatroom_ids.txt
+*.exe
+*.msi
+
+# Temporary files
+*.tmp
+*.bak

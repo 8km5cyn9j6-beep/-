@@ -1,0 +1,16 @@
+{
+  "chatlog_base_url": "http://127.0.0.1:5030",
+  "aliases": [
+    "你的微信昵称"
+  ],
+  "scan_all_groups": true,
+  "scan_hours": 12,
+  "context_before": 5,
+  "context_after": 5,
+  "max_messages_per_run": 80,
+  "output_file": "~/Desktop/微信群@我汇总/微信群@我汇总.txt",
+  "incremental": false,
+  "request_timeout_seconds": 15,
+  "active_probe_timeout_seconds": 3,
+  "detail_timeout_seconds": 8
+}
