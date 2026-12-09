@@ -3,6 +3,7 @@
 这是一个基于 [Chatlog](https://github.com/sjzar/chatlog) 本地 HTTP API 的 Python 工具集合，用于在本机读取微信聊天记录，并按需导出群聊文本、群聊文件或 `@我` 消息上下文。
 
 > Chatlog 负责读取/解密本地微信数据库；本仓库不实现微信数据库解密，也不连接微信服务器。脚本只访问本机的 Chatlog HTTP API，并把结果保存到本地。
+> 电脑微信版本最好在3.9或4.0，具体要求可以看chatlog相关要求
 
 ## 包含的工具
 
@@ -13,7 +14,6 @@
 | `export_wechat_mentions.py` | 提取最近窗口内 @指定昵称的消息及前后文 |
 | `mention_config.example.json` | @消息提取工具的脱敏配置示例 |
 | `run_export_mentions.bat` | @消息提取的普通启动脚本 |
-| `run_export_mentions_debug.bat` | @消息提取的调试启动脚本 |
 
 ## 环境要求
 
